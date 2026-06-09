@@ -1,0 +1,12 @@
+Função seta = Arrow function
+
+objeto é a estrutura abaixo:
+
+pessoa = {
+    nome : "Luan",
+    idade : 34
+}
+
+
+for () {  }
+map     filter      reduce
